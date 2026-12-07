@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090d1a">
+  <meta name="color-scheme" content="dark">
+  <title>Aashir Digital Universe — Android App Download</title>
+  <meta name="description" content="Explore Aashir Digital Universe, a native Android application built with Kotlin and Jetpack Compose. View project details and download the latest signed APK from its official GitHub release.">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <meta name="googlebot" content="index,follow">
+  <meta name="author" content="Aashir-Rajpoot">
+  <meta name="keywords" content="Aashir Digital Universe, Aashir Digital Universe APK, Aashir Digital Universe Android app, download Aashir Digital Universe, Android Kotlin app">
+  <link rel="canonical" href="https://aashir-rajpoot.github.io/AashirDigitalUniverse/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Aashir Digital Universe">
+  <meta property="og:title" content="Aashir Digital Universe — Official Android App">
+  <meta property="og:description" content="Discover Aashir Digital Universe and get the latest signed Android APK from the official GitHub release.">
+  <meta property="og:url" content="https://aashir-rajpoot.github.io/AashirDigitalUniverse/">
+  <meta property="og:image" content="https://aashir-rajpoot.github.io/AashirDigitalUniverse/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Aashir Digital Universe — Android App">
+  <meta name="twitter:description" content="Official project page and Android APK release download.">
+  <meta name="twitter:image" content="https://aashir-rajpoot.github.io/AashirDigitalUniverse/og-image.png">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x2='1' y2='1'%3E%3Cstop stop-color='%237c5cff'/%3E%3Cstop offset='1' stop-color='%2300d5c0'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='18' fill='%230d1428'/%3E%3Cpath d='M32 9 52 20v24L32 55 12 44V20z' fill='none' stroke='url(%23g)' stroke-width='4'/%3E%3Cpath d='m23 35 7-16 11 26' fill='none' stroke='white' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <style>
+    :root{--bg:#090d1a;--panel:#111a2e;--panel2:#0d1528;--text:#f4f7ff;--muted:#aab5ca;--line:rgba(179,196,229,.15);--purple:#8b72ff;--cyan:#38dfd0;--green:#52e0a0;--max:1120px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 78% 0%,rgba(86,73,190,.2),transparent 35%),radial-gradient(ellipse at 5% 30%,rgba(0,180,170,.1),transparent 30%),var(--bg);color:var(--text);font:16px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+    a{color:inherit} .wrap{width:min(var(--max),calc(100% - 40px));margin:auto}
+    .nav{height:78px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
+    .brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:750;letter-spacing:-.03em}
+    .logo{width:42px;height:42px;border-radius:14px;background:linear-gradient(140deg,#7b61ff,#16cfc0);display:grid;place-items:center;box-shadow:0 8px 30px #6e5aff40}
+    .logo svg{width:26px;height:26px}.navlinks{display:flex;gap:26px;align-items:center}.navlinks a{font-size:14px;color:var(--muted);text-decoration:none}.navlinks a:hover{color:white}
+    .pill{border:1px solid var(--line);border-radius:99px;padding:7px 12px;color:#c7d2e8;font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+    .hero{padding:92px 0 78px;display:grid;grid-template-columns:1.2fr .8fr;gap:55px;align-items:center}
+    .eyebrow{display:inline-flex;align-items:center;gap:9px;color:#b8b0ff;font-size:13px;font-weight:700;letter-spacing:.13em;text-transform:uppercase}
+    .dot{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 16px var(--green)}
+    h1{font-size:clamp(42px,6vw,72px);line-height:1.04;letter-spacing:-.065em;margin:22px 0}
+    .gradient{background:linear-gradient(100deg,#fff 5%,#b9adff 50%,#6ee9dc);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .lead{font-size:18px;color:var(--muted);max-width:650px}
+    .actions{display:flex;gap:13px;flex-wrap:wrap;margin:32px 0 18px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 20px;border-radius:14px;text-decoration:none;font-weight:750;transition:.2s transform,.2s box-shadow}
+    .btn:hover{transform:translateY(-2px)}.primary{color:#07111a;background:linear-gradient(110deg,#9c89ff,#52e4d5);box-shadow:0 12px 34px #6d63ed45}.secondary{border:1px solid var(--line);background:#ffffff08}
+    .hint{font-size:13px;color:#8290aa}.hero-art{min-height:370px;position:relative;display:grid;place-items:center}
+    .orb{position:absolute;width:300px;height:300px;border-radius:50%;background:linear-gradient(135deg,#7358f5,#12cdbd);filter:blur(1px);opacity:.16}
+    .phone{position:relative;width:220px;height:350px;border:1px solid #9daeff55;border-radius:34px;background:linear-gradient(155deg,#1b2948,#0b1122 75%);box-shadow:0 30px 90px #0009,inset 0 0 35px #a8a5ff12;padding:14px;transform:rotate(7deg)}
+    .phone:before{content:"";position:absolute;width:65px;height:6px;border-radius:9px;background:#34405c;top:9px;left:50%;transform:translateX(-50%)}
+    .screen{height:100%;border-radius:23px;background:radial-gradient(circle at 50% 25%,#6d58db66,transparent 35%),#101a30;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:20px;text-align:center}
+    .emblem{width:92px;height:92px;border-radius:28px;background:linear-gradient(140deg,#8065ff,#18d5c2);display:grid;place-items:center;box-shadow:0 15px 35px #735bff55}
+    .emblem svg{width:58px;height:58px}.screen strong{font-size:18px;margin-top:22px}.screen small{color:#9eabc4;margin-top:7px}
+    .float{position:absolute;border:1px solid var(--line);background:#121c32eF;backdrop-filter:blur(12px);padding:12px 15px;border-radius:14px;box-shadow:0 16px 40px #0005;font-size:13px}.float.one{top:54px;right:0}.float.two{bottom:50px;left:0}
+    .section{padding:72px 0;border-top:1px solid var(--line)}.section-head{max-width:720px;margin-bottom:30px}.kicker{color:var(--cyan);font-size:12px;font-weight:750;text-transform:uppercase;letter-spacing:.14em}
+    h2{font-size:clamp(29px,4vw,43px);line-height:1.15;letter-spacing:-.045em;margin:10px 0 14px}.sub{color:var(--muted);margin:0}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:linear-gradient(145deg,#151f36,#0e1729);border:1px solid var(--line);border-radius:20px;padding:23px}.card .icon{font-size:24px}.card h3{margin:12px 0 6px;font-size:17px}.card p{margin:0;color:var(--muted);font-size:14px}
+    .facts{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:28px}.fact{padding:18px;border:1px solid var(--line);border-radius:16px;background:#ffffff05}.fact b{display:block;font-size:20px}.fact span{font-size:13px;color:var(--muted)}
+    .download{border:1px solid #8171ff55;background:radial-gradient(ellipse at 100% 0%,#7562ff26,transparent 50%),linear-gradient(140deg,#171e3a,#0e182a);border-radius:26px;padding:38px;display:flex;justify-content:space-between;align-items:center;gap:25px}
+    .download p{color:var(--muted);max-width:650px}.download .actions{margin:18px 0 0}
+    .steps{counter-reset:step;display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.step{padding:20px;border:1px solid var(--line);border-radius:18px;background:#ffffff04}.step:before{counter-increment:step;content:"0" counter(step);color:var(--cyan);font-weight:800;font-size:13px}
+    .faq{max-width:850px}.faq details{border-bottom:1px solid var(--line);padding:18px 0}.faq summary{cursor:pointer;font-weight:700}.faq details p{color:var(--muted);margin:10px 0 0}
+    .footer{border-top:1px solid var(--line);padding:30px 0 45px;color:#8996af;font-size:13px}.footrow{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.footer a{color:#c5cde0;text-decoration:none}
+    @media(max-width:800px){.hero{grid-template-columns:1fr;padding:65px 0 50px;gap:5px}.hero-art{min-height:340px}.grid{grid-template-columns:1fr 1fr}.download{display:block}.steps{grid-template-columns:1fr}.navlinks{gap:14px}.navlinks a:not(.nav-download){display:none}}
+    @media(max-width:520px){.wrap{width:min(100% - 28px,var(--max))}.grid,.facts{grid-template-columns:1fr}.download{padding:25px}.hero{padding-top:52px}.phone{transform:scale(.9) rotate(5deg)}.float.one{right:-3px}.float.two{left:-3px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"SoftwareApplication",
+    "name":"Aashir Digital Universe",
+    "applicationCategory":"MobileApplication",
+    "operatingSystem":"Android",
+    "description":"A native Android application built with Kotlin and Jetpack Compose. The official project page links to its GitHub source repository and published release downloads.",
+    "downloadUrl":"https://github.com/Aashir-Rajpoot/AashirDigitalUniverse/releases/latest",
+    "softwareRequirements":"Android 8.0 (API 26) or later",
+    "author":{"@type":"Person","name":"Aashir Rajpoot","url":"https://github.com/Aashir-Rajpoot"},
+    "codeRepository":"https://github.com/Aashir-Rajpoot/AashirDigitalUniverse"
+  }
+  </script>
+</head>
+<body>
+  <header class="wrap nav">
+    <a class="brand" href="#top" aria-label="Aashir Digital Universe home">
+      <span class="logo" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none"><path d="M32 7 55 20v24L32 57 9 44V20L32 7Z" stroke="white" stroke-width="3"/><path d="m19 42 12-25 14 31" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      <span>Aashir <span class="gradient">Digital Universe</span></span>
+    </a>
+    <nav class="navlinks" aria-label="Main navigation">
+      <a href="#about">About</a><a href="#details">Details</a><a href="#install">Install</a><a href="#faq">FAQ</a>
+      <a class="nav-download" href="https://github.com/Aashir-Rajpoot/AashirDigitalUniverse/releases/latest">Releases ↗</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="wrap hero">
+      <div>
+        <div class="eyebrow"><span class="dot"></span> Official Android project page</div>
+        <h1>Discover a new<br><span class="gradient">digital universe.</span></h1>
+        <p class="lead">Meet Aashir Digital Universe — a native Android application built with Kotlin and Jetpack Compose. Explore the project, review its source, and get the latest signed APK from the official GitHub release.</p>
+        <div class="actions">
+          <a class="btn primary" href="https://github.com/Aashir-Rajpoot/AashirDigitalUniverse/releases/latest/download/AashirDigitalUniverse-release.apk" aria-label="Download latest Aashir Digital Universe Android APK">↓ Download latest APK</a>
+          <a class="btn secondary" href="https://github.com/Aashir-Rajpoot/AashirDigitalUniverse" target="_blank" rel="noopener">View source on GitHub ↗</a>
+        </div>
+        <div class="hint">Android 8.0 (API 26) or later · APK availability depends on a published signed release.</div>
+      </div>
+      <div class="hero-art" aria-label="Illustration of the Aashir Digital Universe app">
+        <div class="orb"></div>
+        <div class="phone"><div class="screen">
+          <div class="emblem"><svg viewBox="0 0 64 64" fill="none"><path d="M32 5 55 18v28L32 59 9 46V18L32 5Z" stroke="white" stroke-width="2.5"/><path d="m18 43 13-27 15 33" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <strong>Aashir Digital<br>Universe</strong><small>Explore. Connect. Discover.</small>
+        </div></div>
+        <div class="float one">✦ Native Android app</div><div class="float two">⌘ Kotlin + Jetpack Compose</div>
+      </div>
+    </section>
+
+    <section class="section" id="about"><div class="wrap">
+      <div class="section-head"><div class="kicker">About the application</div><h2>A native Android project, built for Android.</h2><p class="sub">Aashir Digital Universe is distributed through its official GitHub repository. This page is the central place to learn about the project and find its release downloads.</p></div>
+      <div class="grid">
+        <article class="card"><div class="icon">📱</div><h3>Android application</h3><p>Built as a native Android app rather than a website packaged as an app.</p></article>
+        <article class="card"><div class="icon">⚙️</div><h3>Kotlin technology</h3><p>The project uses Kotlin with Jetpack Compose for its Android application interface.</p></article>
+        <article class="card"><div class="icon">⬇️</div><h3>Official release downloads</h3><p>Download links lead to the project's GitHub Releases, the official distribution source.</p></article>
+      </div>
+    </div></section>
+
+    <section class="section" id="details"><div class="wrap">
+      <div class="section-head"><div class="kicker">Compatibility & project details</div><h2>Know what you're installing.</h2><p class="sub">Check the current release notes and repository before installing. Version information and release assets are maintained on GitHub.</p></div>
+      <div class="facts">
+        <div class="fact"><b>Android 8.0+</b><span>Minimum Android version (API 26)</span></div>
+        <div class="fact"><b>Kotlin</b><span>Native Android development language</span></div>
+        <div class="fact"><b>Jetpack Compose</b><span>Android UI toolkit used by the project</span></div>
+      </div>
+    </div></section>
+
+    <section class="section" id="install"><div class="wrap">
+      <div class="download">
+        <div><div class="kicker">Get the app</div><h2>Download from the official release.</h2><p>Use the latest published signed release for installation. If the direct APK is not available yet, open GitHub Releases to check whether a release has been published.</p>
+          <div class="actions">
+            <a class="btn primary" href="https://github.com/Aashir-Rajpoot/AashirDigitalUniverse/releases/latest/download/AashirDigitalUniverse-release.apk">↓ Download release APK</a>
+            <a class="btn secondary" href="https://github.com/Aashir-Rajpoot/AashirDigitalUniverse/releases">View all releases ↗</a>
+          </div>
+        </div>
+      </div>
+      <div style="height:24px"></div>
+      <div class="section-head"><div class="kicker">Installation guide</div><h2>Install in three simple steps.</h2></div>
+      <div class="steps">
+        <div class="step"><h3>Download</h3><p class="sub">Download the APK from the official GitHub release page to your Android device.</p></div>
+        <div class="step"><h3>Allow installation</h3><p class="sub">If Android asks, allow your browser or file manager to install apps from this source.</p></div>
+        <div class="step"><h3>Install and open</h3><p class="sub">Open the downloaded APK, review the Android installer prompt, and tap Install.</p></div>
+      </div>
+    </div></section>
+
+    <section class="section" id="faq"><div class="wrap faq">
+      <div class="section-head"><div class="kicker">Frequently asked questions</div><h2>Questions about Aashir Digital Universe.</h2></div>
+      <details><summary>What is Aashir Digital Universe?</summary><p>Aashir Digital Universe is a native Android application project built with Kotlin and Jetpack Compose. Its source repository and official release downloads are hosted on GitHub.</p></details>
+      <details><summary>Where can I download the APK?</summary><p>Use the Download APK button on this page or visit the official GitHub Releases page. The direct download works when a signed release containing the expected APK asset has been published.</p></details>
+      <details><summary>Which Android versions are supported?</summary><p>The project configuration specifies a minimum Android SDK level of 26, corresponding to Android 8.0. Check the latest release notes for any updated requirements.</p></details>
+      <details><summary>Is the APK available on Google Play?</summary><p>This page links to GitHub Releases as the project's distribution source. It does not claim that the application is listed on Google Play.</p></details>
+      <details><summary>How can I verify the project?</summary><p>Visit the public GitHub repository to review the source code, workflow, release notes, and published APK asset before installing.</p></details>
+    </div></section>
+  </main>
+
+  <footer class="footer"><div class="wrap footrow">
+    <div>© <span id="year">2026</span> Aashir Digital Universe. Project information and downloads.</div>
+    <div><a href="https://github.com/Aashir-Rajpoot/AashirDigitalUniverse">GitHub repository</a> · <a href="https://github.com/Aashir-Rajpoot/AashirDigitalUniverse/releases">Releases</a> · <a href="https://github.com/Aashir-Rajpoot">Developer profile</a></div>
+  </div></footer>
+  <script>document.getElementById("year").textContent=new Date().getFullYear();</script>
+</body>
+</html>
